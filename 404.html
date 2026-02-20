@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Redirecting...</title>
+
+<script>
+
+// GitHub repo base path
+var basePath = "/getshft";
+
+// Get current path
+var fullPath = window.location.pathname;
+
+// Remove base path
+var page = fullPath.replace(basePath, "").replace(/^\/+/, "");
+
+// If empty, go home
+if(page === "") {
+  window.location.replace(basePath + "/index.html");
+}
+
+// Add .html automatically
+else if(!page.endsWith(".html")) {
+  window.location.replace(basePath + "/" + page + ".html");
+}
+
+</script>
+
+</head>
+
+<body>
+Redirecting...
+</body>
+  </html>
